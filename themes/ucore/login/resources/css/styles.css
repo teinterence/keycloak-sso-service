@@ -1,0 +1,330 @@
+/* macOS / Apple Style Theme for Ucore Keycloak */
+
+:root {
+  --pf-v5-global--FontFamily--sans-serif: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+
+body {
+  font-family: var(--pf-v5-global--FontFamily--sans-serif);
+  background: #f5f5f7 !important;
+  color: #1d1d1f;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+/* Master Layout Override */
+.pf-v5-c-login {
+  background: #f5f5f7 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 100vh !important;
+  width: 100vw !important;
+}
+
+.pf-v5-c-login::before {
+  display: none !important;
+}
+
+/* Container Spacing */
+.pf-v5-c-login__container {
+  display: block !important;
+  /* Destroy any patternfly grid layouts */
+  width: 100% !important;
+  max-width: 640px !important;
+  margin: 0 auto !important;
+  padding: 1rem !important;
+}
+
+/* Header */
+.pf-v5-c-login__header {
+  margin: 0 auto 2rem auto !important;
+  width: 100% !important;
+  text-align: center !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+
+/* Card Style (Glassmorphism) */
+.pf-v5-c-login__main {
+  background: rgba(255, 255, 255, 0.75) !important;
+  backdrop-filter: blur(30px) !important;
+  -webkit-backdrop-filter: blur(30px) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  padding: 3rem 2.5rem !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+}
+
+/* Brand Text Override */
+.pf-v5-c-brand {
+  font-size: 2.5rem !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.03em !important;
+  color: #1d1d1f !important;
+  display: block !important;
+}
+
+/* Page Title (Sign in to your account) */
+.pf-v5-c-title {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  color: #1d1d1f !important;
+  text-align: center !important;
+  margin-bottom: 2rem !important;
+  letter-spacing: -0.01em !important;
+}
+
+/* Form Group overrides */
+.pf-v5-c-form__group:not(:first-child) {
+  margin-top: 1.5rem !important;
+}
+
+.pf-v5-c-form__group-label {
+  padding-bottom: 0.5rem !important;
+}
+
+/* Base Input Span */
+.pf-v5-c-form-control {
+  border-radius: 12px !important;
+  background-color: rgba(255, 255, 255, 0.8) !important;
+  border: 1px solid #d2d2d7 !important;
+  padding: 0 !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+  height: 48px !important;
+  box-shadow: none !important;
+  display: flex !important;
+  align-items: center !important;
+  overflow: hidden !important;
+}
+
+/* Remove PatternFly pseudo underlines completely */
+.pf-v5-c-form-control::before,
+.pf-v5-c-form-control::after {
+  display: none !important;
+}
+
+.pf-v5-c-form-control:focus-within {
+  border-color: #0071e3 !important;
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.2) !important;
+  background-color: #ffffff !important;
+}
+
+/* Actual Input Element Fixes */
+.pf-v5-c-form-control input {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 16px !important;
+  font-size: 1rem !important;
+  color: #1d1d1f !important;
+  width: 100% !important;
+  height: 100% !important;
+  outline: none !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  appearance: none !important;
+}
+
+/* Specifically target the password field toggle button spacing */
+.pf-v5-c-input-group {
+  display: flex !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  border-radius: 12px !important;
+  background-color: rgba(255, 255, 255, 0.8) !important;
+  border: 1px solid #d2d2d7 !important;
+  overflow: hidden !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+  height: 48px !important;
+}
+
+.pf-v5-c-input-group:focus-within {
+  border-color: #0071e3 !important;
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.2) !important;
+  background-color: #ffffff !important;
+}
+
+.pf-v5-c-input-group .pf-v5-c-form-control {
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  height: 100% !important;
+}
+
+.pf-v5-c-input-group .pf-v5-c-button {
+  background: transparent !important;
+  border: none !important;
+  color: #86868b !important;
+  padding: 0 16px !important;
+  margin: 0 !important;
+  height: 100% !important;
+  text-decoration: none !important;
+  box-shadow: none !important;
+}
+
+.pf-v5-c-input-group .pf-v5-c-button::after,
+.pf-v5-c-input-group .pf-v5-c-button::before {
+  display: none !important;
+  border: none !important;
+}
+
+.pf-v5-c-input-group .pf-v5-c-button:hover {
+  color: #1d1d1f !important;
+}
+
+/* Overriding Webkit Autofill Background */
+.pf-v5-c-form-control input:-webkit-autofill,
+.pf-v5-c-form-control input:-webkit-autofill:hover,
+.pf-v5-c-form-control input:-webkit-autofill:focus,
+.pf-v5-c-form-control input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 100px #ffffff inset !important;
+  -webkit-text-fill-color: #1d1d1f !important;
+  border-radius: 12px !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+}
+
+/* Input placeholder */
+.pf-v5-c-form-control input::placeholder {
+  color: #86868b !important;
+}
+
+/* Labels */
+.pf-v5-c-form__label-text {
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  color: #1d1d1f !important;
+}
+
+/* Required asterisk */
+.pf-v5-c-form__label-required {
+  color: #ff3b30 !important;
+}
+
+/* Primary Button */
+.pf-v5-c-button.pf-m-primary {
+  background-color: #0071e3 !important;
+  color: white !important;
+  border-radius: 24px !important;
+  padding: 14px 24px !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  border: none !important;
+  transition: all 0.2s ease !important;
+  width: 100% !important;
+  margin-top: 1.5rem !important;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05) !important;
+}
+
+.pf-v5-c-button.pf-m-primary:hover {
+  background-color: #0077ed !important;
+  transform: scale(1.02) !important;
+}
+
+.pf-v5-c-button.pf-m-primary:active {
+  transform: scale(0.98) !important;
+  background-color: #0060c0 !important;
+}
+
+/* Secondary Actions */
+.pf-v5-c-login__main-footer-band {
+  margin-top: 2rem !important;
+  text-align: center !important;
+  display: block !important;
+}
+
+/* Links */
+a,
+.pf-v5-c-button.pf-m-link {
+  color: #0071e3 !important;
+  text-decoration: none !important;
+  font-weight: 400 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+a:hover,
+.pf-v5-c-button.pf-m-link:hover {
+  text-decoration: none !important;
+  opacity: 0.8 !important;
+}
+
+/* Checkbox */
+.pf-v5-c-check__input {
+  border-radius: 4px !important;
+  border: 1px solid #d2d2d7 !important;
+  width: 1.25rem !important;
+  height: 1.25rem !important;
+  margin-top: 0.1rem !important;
+  appearance: auto !important;
+}
+
+.pf-v5-c-check__input:checked {
+  background-color: #0071e3 !important;
+  border-color: #0071e3 !important;
+}
+
+.pf-v5-c-check__label {
+  font-size: 0.875rem !important;
+  color: #1d1d1f !important;
+}
+
+/* Alerts and Errors */
+.pf-v5-c-alert {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06) !important;
+}
+
+.pf-v5-c-alert.pf-m-danger {
+  background-color: #fff2f2 !important;
+  color: #d11124 !important;
+}
+
+.pf-v5-c-alert.pf-m-danger .pf-v5-c-alert__icon {
+  color: #ff3b30 !important;
+}
+
+.pf-v5-c-alert.pf-m-danger .pf-v5-c-alert__title {
+  color: #d11124 !important;
+  font-weight: 500 !important;
+}
+
+/* Subtext */
+.pf-v5-c-helper-text__item-text,
+.pf-v5-c-login__main-footer-links-item,
+.pf-v5-c-login__main-footer-band-item {
+  color: #424245 !important;
+}
+
+/* Language selector */
+#login-select-toggle {
+  border-radius: 16px !important;
+  border: 1px solid #d2d2d7 !important;
+  background: rgba(255, 255, 255, 0.6) !important;
+  padding: 4px 12px !important;
+  font-size: 0.8rem !important;
+  color: #1d1d1f !important;
+  text-align: center !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+  padding-right: 2rem !important;
+}
+
+.pf-v5-c-login__main-header-utilities {
+  justify-content: center !important;
+  margin-bottom: 2rem !important;
+}
+
+/* Custom logo style using pseudo-element in case FTL logo override isn't strictly used */
+.ucore-brand {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px;
+}

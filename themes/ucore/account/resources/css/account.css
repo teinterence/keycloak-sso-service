@@ -1,0 +1,12 @@
+/* Ucore Account Console Overrides */
+
+/* Ensure no patternfly specific text styling gets in the way of the image, although React will put the img inside this tag. */
+.pf-v5-c-page__header-brand-link {
+    display: flex !important;
+    align-items: center !important;
+}
+
+/* Optional: Apple-style font alignment across account console */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
